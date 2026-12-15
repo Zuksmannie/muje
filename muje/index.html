@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MUJE | Ride with MUJE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Leaflet Map -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+
+
+<body>
+
+    <!-- Header -->
+    <header class="app-header">
+        <div class="logo">
+            <h2>muje<span>.</span></h2>
+        </div>
+
+        <button class="profile-btn">
+            <span>☰</span>
+        </button>
+    </header>
+
+
+    <!-- Map -->
+    <main class="map-container">
+
+        <div id="map"></div>
+
+        <!-- Locate Me -->
+        <button class="locate-btn" id="locate-btn">
+            ◎
+        </button>
+
+    </main>
+
+
+    <!-- Booking Panel -->
+    <section class="booking-panel">
+
+        <div class="panel-handle"></div>
+
+        <div class="booking-heading">
+            <h2>Where are you going?</h2>
+            <p>Get a keke ride to your destination.</p>
+        </div>
+
+        <form id="booking-form">
+
+            <div class="location-inputs">
+
+                <div class="input-group">
+                    <span class="location-dot pickup-dot"></span>
+
+                    <input
+                        type="text"
+                        id="pickup"
+                        placeholder="Enter pickup location"
+                        required
+                    >
+                </div>
+
+                <div class="location-divider"></div>
+
+                <div class="input-group">
+                    <span class="location-dot destination-dot"></span>
+
+                    <input
+                        type="text"
+                        id="destination"
+                        placeholder="Where are you going?"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <button type="submit" class="search-btn">
+                Search for Keke
+            </button>
+
+        </form>
+
+        <p class="booking-note">
+            Safe rides. Convenient journeys.
+        </p>
+
+    </section>
+
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
